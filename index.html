@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Doughnut World</title>
+<style>
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, #ff6a00, #ff007b);
+    color: white;
+}
+header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+header img {
+    width: 250px;
+    border-radius: 20px;
+    box-shadow: 0 0 20px rgba(255,255,255,0.5);
+}
+.homepage {
+    text-align: center;
+    padding: 50px 20px;
+}
+.homepage h2 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    text-shadow: 4px 4px 10px rgba(0,0,0,0.7);
+}
+.homepage p {
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+.homepage a {
+    padding: 12px 25px;
+    font-size: 1.2rem;
+    color: #ff6a00;
+    background: white;
+    border-radius: 50px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+.homepage a:hover {
+    background: #ff6a00;
+    color: white;
+    box-shadow: 0 0 15px rgba(255,255,255,0.7);
+}
+
+/* Flip Cards */
+.apps {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+    gap: 30px;
+    padding: 50px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+.flip-card {
+    background-color: transparent;
+    perspective: 1000px;
+}
+.flip-card-inner {
+    position: relative;
+    width: 100%;
+    height: 350px;
+    text-align: center;
+    transition: transform 0.8s;
+    transform-style: preserve-3d;
+    border-radius: 20px;
+}
+.flip-card:hover .flip-card-inner {
+    transform: rotateY(180deg);
+}
+.flip-card-front, .flip-card-back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+    border-radius: 20px;
+    overflow: hidden;
+}
+.flip-card-front {
+    background: rgba(255,255,255,0.1);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.flip-card-front img {
+    width: 80%;
+    max-width: 150px;
+    margin-bottom: 15px;
+    border-radius: 15px;
+}
+.flip-card-front h3 {
+    margin-bottom: 10px;
+}
+.flip-card-back {
+    background: rgba(0,0,0,0.7);
+    color: white;
+    transform: rotateY(180deg);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+.flip-card-back p {
+    margin-bottom: 20px;
+}
+.flip-card-back a {
+    padding: 10px 20px;
+    color: #ff6a00;
+    background: white;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+.flip-card-back a:hover {
+    background: #ff6a00;
+    color: white;
+    box-shadow: 0 0 15px rgba(255,255,255,0.7);
+}
+footer {
+    padding: 15px;
+    text-align: center;
+    background: rgba(0,0,0,0.8);
+    color: white;
+}
+</style>
+</head>
+<body>
+
+<!-- Header / Logo -->
+<header>
+    <img src="World.png" alt="Doughnut World Logo">
+</header>
+
+<!-- Homepage -->
+<section class="homepage">
+    <h2>🍩 Welcome to Doughnut World</h2>
+    <p>Explore our innovative digital ecosystem designed for creativity, entrepreneurship, and growth.</p>
+    <p>From finance and real estate to eCommerce and software, Doughnut World has it all.</p>
+    <p>Connect, discover, and unlock new opportunities across multiple applications.</p>
+    <p>Step into the future of digital empowerment and middleman entrepreneurship.</p>
+    <a href="#apps">Explore the Apps →</a>
+</section>
+
+<!-- Apps Page -->
+<section id="apps" class="apps">
+    <!-- HorizonX -->
+    <div class="flip-card">
+        <div class="flip-card-inner">
+            <div class="flip-card-front">
+                <img src="Horizon.jpg" alt="HorizonX">
+                <h3>HorizonX</h3>
+            </div>
+            <div class="flip-card-back">
+                <p>JSE Shares Platform – Track and invest in shares with ease.</p>
+                <a href="https://blacklogic-dev.github.io/HorizonX-App/">Explore</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- RoyalLogic Estate -->
+    <div class="flip-card">
+        <div class="flip-card-inner">
+            <div class="flip-card-front">
+                <img src="Logic.jpg" alt="RoyalLogic Estate">
+                <h3>RoyalLogic Estate</h3>
+            </div>
+            <div class="flip-card-back">
+                <p>Property Estate – Buy, manage, and explore real estate opportunities.</p>
+                <a href="https://blacklogic-dev.github.io/RoyalLogic/">Explore</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- CraftStore -->
+    <div class="flip-card">
+        <div class="flip-card-inner">
+            <div class="flip-card-front">
+                <img src="Store.jpg" alt="CraftStore">
+                <h3>CraftStore</h3>
+            </div>
+            <div class="flip-card-back">
+                <p>Ecommerce & Digital Marketing – Sell products and grow your online business.</p>
+                <a href="https://blacklogic-dev.github.io/CraftStore/marketing.html">Explore</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- TechWise -->
+    <div class="flip-card">
+        <div class="flip-card-inner">
+            <div class="flip-card-front">
+                <img src="Wise.jpg" alt="TechWise">
+                <h3>TechWise</h3>
+            </div>
+            <div class="flip-card-back">
+                <p>Software Selling & Middleman Entrepreneurship – Create, connect, and earn.</p>
+                <a href="https://blacklogic-dev.github.io/TechWise-1.0/marketing.html">Explore</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>Doughnut World &copy; 2024 | Empowering Digital Creativity 🍩</p>
+</footer>
+
+</body>
+</html>
